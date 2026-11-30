@@ -62,7 +62,7 @@ h1{font-size:clamp(2.7rem,11vw,5.6rem)}h2{font-size:clamp(1.9rem,6vw,2.9rem)}
 .hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
 .appt-note{margin:16px 0 0;color:var(--accent);font-weight:600}
 address{font-style:normal;font-size:1.25rem;margin:0 0 22px;font-weight:600}
-.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.gallery figure{margin:0;border-radius:var(--r);overflow:hidden}.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.gallery.wide{grid-template-columns:1fr;max-width:820px}.gallery.wide img{aspect-ratio:auto}.gallery figure{margin:0;border-radius:var(--r);overflow:hidden}.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover}
 .cta{padding:60px 0;border-top:1px solid var(--line);text-align:center}.cta .btn-row{justify-content:center}
 .foot{padding:28px 0 36px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}.foot p{margin:4px 0}
 .disclaimer{font-size:.76rem;opacity:.75}
@@ -87,6 +87,15 @@ address{font-style:normal;font-size:1.25rem;margin:0 0 22px;font-weight:600}
 .hnote{margin-top:14px}
 .g6{grid-template-columns:repeat(2,1fr)}
 @media (min-width:760px){.g6{grid-template-columns:repeat(3,1fr)}.nmenu.n1{grid-template-columns:minmax(0,420px)}.nmenu.n2{grid-template-columns:repeat(2,1fr)}.nmenu.n4{grid-template-columns:repeat(4,1fr)}}
+.gx{grid-template-columns:repeat(2,1fr)}.gx img{aspect-ratio:4/3}.gx.n1{grid-template-columns:1fr;max-width:820px}.gx.n1 img{aspect-ratio:auto;width:auto;max-width:100%;max-height:640px}
+@media (min-width:760px){.gx.n2{grid-template-columns:repeat(2,1fr)}.gx.n3{grid-template-columns:repeat(3,1fr)}}
+.pricing{display:grid;gap:16px;margin-bottom:18px}
+.pr-group{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px 22px 12px}
+.pr-group h3{font-family:var(--fd);font-weight:500;font-size:1.35rem;margin:0 0 10px;color:var(--accent2)}
+.pr-group ul{list-style:none;margin:0;padding:0}.pr-group li{padding:9px 0;border-bottom:1px solid var(--line)}.pr-group li:last-child{border-bottom:0}
+.pr-top{display:flex;align-items:baseline;gap:10px}.pr-name{font-weight:600}.pr-price{font-weight:700;white-space:nowrap;color:var(--ink)}.pr-meta{color:var(--muted);font-size:.86rem;margin-top:2px}
+@media (min-width:760px){.pricing{grid-template-columns:repeat(2,1fr);align-items:start}}
+@media (min-width:1060px){.pricing{grid-template-columns:repeat(3,1fr)}}
 .art{position:relative;aspect-ratio:1/1;max-width:520px;width:100%;justify-self:center;border-radius:36px;overflow:hidden;display:grid;place-items:center}
 .art-bay{background:linear-gradient(180deg,#bfe3e8 0%,#7cc2cc 45%,#1f7a8c 100%);box-shadow:0 40px 80px -40px rgba(15,59,76,.6)}
 .art-bay span{font-family:var(--fd);font-weight:600;font-style:italic;font-size:min(58vw,320px);line-height:1;color:rgba(255,255,255,.95);transform:translateY(-8%);text-shadow:0 18px 50px rgba(15,59,76,.35);z-index:2}
@@ -100,7 +109,7 @@ address{font-style:normal;font-size:1.25rem;margin:0 0 22px;font-weight:600}
 </style></head>
 <body class="t-world-nails">
 <header class="top"><div class="wrap top-in"><a class="brand" href="#top"><span>World Nails</span></a>
-<nav class="nav"><a href="#reviews">Reviews</a><a href="#visit">Hours</a><a href="#visit">Location</a></nav>
+<nav class="nav"><a href="#work">Gallery</a><a href="#reviews">Reviews</a><a href="#visit">Hours</a><a href="#visit">Location</a></nav>
 <a class="btn btn-accent btn-sm" href="tel:+12513800868">Book now</a></div></header>
 <main id="top">
 <section class="hero"><div class="wrap hero-in">
@@ -115,7 +124,7 @@ address{font-style:normal;font-size:1.25rem;margin:0 0 22px;font-weight:600}
 </div>
 <figure class="hero-photo"><img src="assets/bestpros-cover.jpg" width="800" height="600" alt="Nail work at World Nails" fetchpriority="high"></figure>
 </div></section>
-
+<section class="sec" id="work"><div class="wrap"><div class="sec-head"><p class="kicker">Gallery</p><h2>A closer look</h2></div><div class="gallery gx n1"><figure><img src="assets/bestpros-menu.jpg" width="800" height="600" alt="Photo of World Nails" loading="lazy"></figure></div></div></section>
 
 <section class="sec" id="reviews"><div class="wrap"><div class="sec-head"><p class="kicker">Reviews</p><h2>Loved by clients</h2>
 <p class="rating-big"><strong>4.7</strong> <span class="stars" role="img" aria-label="4.7 out of 5 stars"><span class="on" style="width:94%">★★★★★</span>★★★★★</span> <span>865 Google reviews</span></p></div><div class="reviews"><figure class="review"><span class="stars" role="img" aria-label="5 out of 5 stars"><span class="on" style="width:100%">★★★★★</span>★★★★★</span><blockquote>“Wonderful people that do an excellent job every time! Best pedi I’ve ever had. Every time!”</blockquote></figure><figure class="review"><span class="stars" role="img" aria-label="5 out of 5 stars"><span class="on" style="width:100%">★★★★★</span>★★★★★</span><blockquote>“Unexpected 5 months in Mobile. My Daughter introduced me to World Nails for my pedicures. The technicians are very good and dedicated to their work. The Deluxe service is the best for me. I appreciate all the pampering. Mostly, I am in awe, with the process for repairs. My big toes nails were chipped and the other was broken, it&#x27;s been 5 months, the acrylic built nail is still in place. I received a service on yesterday, with a issue to the direct in which my toe is turning (high heels,from my past) the tech with the pink hair made a adjustment to the build and my toe look better now. Please give them a try..”</blockquote></figure><figure class="review"><span class="stars" role="img" aria-label="5 out of 5 stars"><span class="on" style="width:100%">★★★★★</span>★★★★★</span><blockquote>“Great job on repairing my cracked toenail.Fast service and nice door massage!Good attention to detail when painting my white tips on my toes.”</blockquote></figure></div></div></section>
