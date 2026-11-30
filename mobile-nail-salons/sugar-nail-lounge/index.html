@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Sugar Nail Lounge · Nail salon in Mobile, AL (concept preview)</title>
+<meta name="description" content="Concept preview for Sugar Nail Lounge, 6750 Airport Blvd #4, Mobile, AL 36608. Not the official website.">
+<meta name="theme-color" content="#f7f1ff">
+<style>
+@font-face{font-family:'Fraunces';src:url(assets/fonts/Fraunces.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Nunito';src:url(assets/fonts/Nunito.woff2) format('woff2');font-weight:100 900;font-display:swap}
+
+:root{--bg:#f7f1ff;--surface:#ffffff;--ink:#2e1d4a;--muted:#6c5d86;--accent:#8a4fd1;--accent-ink:#ffffff;--accent2:#c25ea8;--line:#e6dcf5;--r:999px;
+--fd:'Fraunces',Georgia,serif;--fb:'Nunito',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--fb);padding-bottom:76px}
+img{max-width:100%;height:auto;display:block}a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2{font-family:var(--fd);font-weight:600;text-transform:none;letter-spacing:-.02em;line-height:1.02;margin:0 0 .4em}
+h1{font-size:clamp(2.7rem,11vw,5.6rem)}h2{font-size:clamp(1.9rem,6vw,2.9rem)}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;gap:16px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--fd);font-weight:600;text-transform:none;font-size:1.25rem;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.brand span{overflow:hidden;text-overflow:ellipsis}
+.brand-logo{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.nav{margin-left:auto;display:none;gap:22px;font-size:.95rem}.nav a{text-decoration:none;color:var(--muted)}.nav a:hover{color:var(--ink)}
+.top .btn-sm{margin-left:auto}
+.btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;font-weight:700;border-radius:var(--r);padding:12px 20px;line-height:1.15;transition:transform .15s,box-shadow .15s,background .15s;text-align:center}
+.btn small{white-space:nowrap;font-weight:500;font-size:.78rem;opacity:.85;margin-top:3px}
+.btn-accent{background:var(--accent);color:var(--accent-ink)}.btn-accent:hover{transform:translateY(-1px);box-shadow:0 10px 24px -10px var(--accent)}
+.btn-ghost{border:1.5px solid var(--line);color:var(--ink);background:transparent}.btn-ghost:hover{border-color:var(--ink)}
+.btn-sm{padding:9px 16px;font-size:.92rem;flex-shrink:0}.btn-lg{padding:15px 26px;font-size:1.08rem;min-width:170px}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+.hero{background:radial-gradient(700px 420px at 100% 0%, rgba(255,182,214,.55), transparent 62%), radial-gradient(700px 480px at 0% 100%, rgba(170,140,255,.28), transparent 60%), #f7f1ff;padding:44px 0 56px;overflow:hidden}
+.hero-in{display:grid;gap:36px;align-items:center}
+.eyebrow,.kicker{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent2);font-weight:700;margin:0 0 14px}
+.badge{display:inline-block;border:1px solid var(--accent);color:var(--accent);padding:4px 12px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px;border-radius:999px}
+.pull{font-size:clamp(1.08rem,3.6vw,1.3rem);color:var(--muted);max-width:34ch;margin:0 0 18px;font-style:italic}
+.rating{margin:0 0 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.rating strong{font-size:1.4rem}.rating span{color:var(--muted)}
+.stars{position:relative;display:inline-block;color:color-mix(in srgb,#f5b301 25%,transparent);letter-spacing:2px;font-size:1.05rem;line-height:1;white-space:nowrap}.stars .on{position:absolute;inset:0 auto 0 0;overflow:hidden;color:#f5b301}
+.addr{margin:20px 0 0;color:var(--muted);font-size:.95rem}.addr a{text-decoration-color:var(--line);text-underline-offset:4px}
+.hero-photo{margin:0;border-radius:calc(var(--r) * 1.4);overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.55);border:1px solid var(--line)}
+.hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-photo.tall img{aspect-ratio:4/5}
+.sec{padding:64px 0;border-top:1px solid var(--line)}
+.sec-head{margin-bottom:28px}
+.reviews{display:grid;gap:18px}
+.review{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.review blockquote{margin:8px 0 0;font-size:1.02rem}.review figcaption{margin-top:14px;color:var(--muted);font-weight:600;font-size:.92rem}
+.rating-big{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0;color:var(--muted)}.rating-big strong{font-family:var(--fd);font-size:2.4rem;color:var(--ink)}
+.chips{list-style:none;padding:0;margin:0 0 18px;display:flex;flex-wrap:wrap;gap:10px}
+.chips li{background:var(--surface);border:1px solid var(--line);padding:10px 16px;border-radius:999px;font-weight:600}
+.fine{color:var(--muted);font-size:.88rem;margin:6px 0}
+.menu{list-style:none;padding:0;margin:0 0 14px;display:grid;gap:12px}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
+.svc-top{display:flex;align-items:baseline;gap:10px}.svc-name{font-weight:700;font-size:1.1rem}.dots{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px)}
+.svc-price{font-family:var(--fd);font-size:1.6rem;color:var(--accent)}.svc-meta{color:var(--muted);font-size:.92rem;margin-top:4px}
+.menu + .fine + .btn{margin-top:14px}
+.visit{display:grid;gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.hours{width:100%;border-collapse:collapse}.hours th,.hours td{padding:9px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:500}
+.hours td{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}.hours tr.closed td,.hours tr.closed th{color:var(--muted);font-weight:400}
+.hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
+.appt-note{margin:16px 0 0;color:var(--accent);font-weight:600}
+address{font-style:normal;font-size:1.25rem;margin:0 0 22px;font-weight:600}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.gallery figure{margin:0;border-radius:var(--r);overflow:hidden}.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.cta{padding:60px 0;border-top:1px solid var(--line);text-align:center}.cta .btn-row{justify-content:center}
+.foot{padding:28px 0 36px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}.foot p{margin:4px 0}
+.disclaimer{font-size:.76rem;opacity:.75}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:2fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.mbar a{display:flex;align-items:center;justify-content:center;height:50px;border-radius:var(--r);text-decoration:none;font-weight:800;font-size:1.02rem}
+.mb-book{background:var(--accent);color:var(--accent-ink)}.mb-alt{border:1.5px solid var(--line)}
+@media (max-width:420px){.btn-lg{flex:1 1 140px;min-width:0;padding:14px 10px}}
+@media (min-width:760px){
+ body{padding-bottom:0}.mbar{display:none}.nav{display:flex}.top .btn-sm{margin-left:8px}
+ .hero{padding:84px 0 96px}.hero-in{grid-template-columns:1.05fr .95fr;gap:56px}
+ .reviews{grid-template-columns:repeat(3,1fr)}.visit{grid-template-columns:1fr 1fr}.menu{grid-template-columns:repeat(3,1fr)}
+ .gallery{grid-template-columns:repeat(4,1fr)}.sec{padding:88px 0}
+}
+
+.review,.card,.svc,.chips li{border-radius:26px}
+.hero-photo{border-radius:calc(26px + 6px)}
+.gallery figure{border-radius:26px}
+.review{box-shadow:0 18px 40px -30px rgba(0,0,0,.35)}
+.pull{font-family:var(--fd);font-style:italic;font-size:clamp(1.25rem,4.2vw,1.6rem);line-height:1.35;color:var(--ink);opacity:.85}
+.nmenu .svc{display:flex;flex-direction:column;gap:4px}
+.nmenu .svc-meta{margin:0}
+.hnote{margin-top:14px}
+.g6{grid-template-columns:repeat(2,1fr)}
+@media (min-width:760px){.g6{grid-template-columns:repeat(3,1fr)}.nmenu.n1{grid-template-columns:minmax(0,420px)}.nmenu.n2{grid-template-columns:repeat(2,1fr)}.nmenu.n4{grid-template-columns:repeat(4,1fr)}}
+.art{position:relative;aspect-ratio:1/1;max-width:520px;width:100%;justify-self:center;border-radius:36px;overflow:hidden;display:grid;place-items:center}
+.art-bay{background:linear-gradient(180deg,#bfe3e8 0%,#7cc2cc 45%,#1f7a8c 100%);box-shadow:0 40px 80px -40px rgba(15,59,76,.6)}
+.art-bay span{font-family:var(--fd);font-weight:600;font-style:italic;font-size:min(58vw,320px);line-height:1;color:rgba(255,255,255,.95);transform:translateY(-8%);text-shadow:0 18px 50px rgba(15,59,76,.35);z-index:2}
+.art-bay i{position:absolute;left:-10%;width:120%;height:40%;border-radius:45% 55% 0 0/60% 60% 0 0;background:rgba(255,255,255,.18)}
+.art-bay .w1{bottom:-6%}.art-bay .w2{bottom:-16%;left:-30%;background:rgba(255,255,255,.14)}.art-bay .w3{bottom:-26%;left:5%;background:rgba(15,59,76,.25)}
+.art-sassy{background:linear-gradient(135deg,#2d0b2a,#5b1243 60%,#8e1b55);box-shadow:0 40px 80px -40px rgba(45,11,42,.7);align-content:center;gap:26px;padding:36px}
+.art-sassy .sw{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;width:min(70%,300px)}
+.art-sassy .sw i{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.75) 0 8%,transparent 22%),var(--c);box-shadow:inset 0 -8px 16px rgba(0,0,0,.18),0 10px 24px -10px rgba(0,0,0,.6)}
+.art-sassy span{font-family:var(--fd);font-weight:800;color:#fff;font-size:clamp(2.4rem,10vw,4rem);letter-spacing:-.04em;text-align:center}
+.t-sugar-nail-lounge .hero-photo{border:0;box-shadow:0 30px 70px -30px rgba(138,79,209,.55)}.t-sugar-nail-lounge .review{border:0}
+</style></head>
+<body class="t-sugar-nail-lounge">
+<header class="top"><div class="wrap top-in"><a class="brand" href="#top"><span>Sugar Nail Lounge</span></a>
+<nav class="nav"><a href="#reviews">Reviews</a><a href="#visit">Hours</a><a href="#visit">Location</a></nav>
+<a class="btn btn-accent btn-sm" href="tel:+12512197931">Book now</a></div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-in">
+<div class="hero-copy">
+<p class="eyebrow">Nail lounge · Airport Blvd · West Mobile</p>
+<h1>Sugar Nail Lounge</h1>
+<p class="pull">“My nails look elegant and lasted so long without lifting.”</p>
+<p class="rating"><strong>4.8</strong> <span class="stars" role="img" aria-label="4.8 out of 5 stars"><span class="on" style="width:96%">★★★★★</span>★★★★★</span> <span>· 161 Google reviews</span></p>
+<div class="btn-row"><a class="btn btn-accent btn-lg" href="tel:+12512197931">Book now<small>Call (251) 219-7931</small></a>
+<a class="btn btn-ghost btn-lg" href="tel:+12512197931">Call<small>(251) 219-7931</small></a></div>
+<p class="addr"><a href="https://www.google.com/maps/search/?api=1&query=Sugar+Nail+Lounge+6750+Airport+Blvd+%234%2C+Mobile%2C+AL+36608" target="_blank" rel="noopener">6750 Airport Blvd #4, Mobile, AL 36608</a></p>
+</div>
+<figure class="hero-photo"><img src="assets/bestpros-cover.jpg" width="800" height="600" alt="Nail work at Sugar Nail Lounge" fetchpriority="high"></figure>
+</div></section>
+
+
+<section class="sec" id="reviews"><div class="wrap"><div class="sec-head"><p class="kicker">Reviews</p><h2>Loved by clients</h2>
+<p class="rating-big"><strong>4.8</strong> <span class="stars" role="img" aria-label="4.8 out of 5 stars"><span class="on" style="width:96%">★★★★★</span>★★★★★</span> <span>161 Google reviews</span></p></div><div class="reviews"><figure class="review"><span class="stars" role="img" aria-label="5 out of 5 stars"><span class="on" style="width:100%">★★★★★</span>★★★★★</span><blockquote>“Very impressed with the service and attention to detail. My nails look elegant and lasted so long without lifting.”</blockquote></figure><figure class="review"><span class="stars" role="img" aria-label="5 out of 5 stars"><span class="on" style="width:100%">★★★★★</span>★★★★★</span><blockquote>“I had a great experience. The staff is friendly and my nails look absolutely stunning.”</blockquote></figure><figure class="review"><span class="stars" role="img" aria-label="5 out of 5 stars"><span class="on" style="width:100%">★★★★★</span>★★★★★</span><blockquote>“The girl did my SNS dip nails and she did so much of a great job I have to come back. Thank you so much this is the best nails I&#x27;ve ever had! I&#x27;m so happy I went and I can&#x27;t wait to go back!”</blockquote></figure></div></div></section>
+<section class="sec" id="visit"><div class="wrap visit">
+<div class="card"><p class="kicker">Hours</p><h2>Come see us</h2><table class="hours"><tr><th>Monday</th><td>9:30 AM–7 PM</td></tr><tr><th>Tuesday</th><td>9:30 AM–7 PM</td></tr><tr><th>Wednesday</th><td>9:30 AM–7 PM</td></tr><tr><th>Thursday</th><td>9:30 AM–7 PM</td></tr><tr><th>Friday</th><td>9:30 AM–7 PM</td></tr><tr><th>Saturday</th><td>9 AM–6:30 PM</td></tr><tr class="closed"><th>Sunday</th><td>Closed</td></tr></table></div>
+<div class="card"><p class="kicker">Location</p><h2>Find the salon</h2><address>6750 Airport Blvd #4, Mobile, AL 36608</address>
+<div class="btn-row"><a class="btn btn-accent" href="https://www.google.com/maps/search/?api=1&query=Sugar+Nail+Lounge+6750+Airport+Blvd+%234%2C+Mobile%2C+AL+36608" target="_blank" rel="noopener">Get directions</a><a class="btn btn-ghost" href="tel:+12512197931">Call (251) 219-7931</a></div></div>
+</div></section>
+<section class="cta"><div class="wrap cta-in"><h2>Ready for fresh nails?</h2><div class="btn-row"><a class="btn btn-accent btn-lg" href="tel:+12512197931">Book now<small>Call (251) 219-7931</small></a><a class="btn btn-ghost btn-lg" href="https://www.google.com/maps/search/?api=1&query=Sugar+Nail+Lounge+6750+Airport+Blvd+%234%2C+Mobile%2C+AL+36608" target="_blank" rel="noopener">Directions<small>Google Maps</small></a></div></div></section>
+</main>
+<footer class="foot"><div class="wrap"><p><strong>Sugar Nail Lounge</strong> · 6750 Airport Blvd #4, Mobile, AL 36608 · <a href="tel:+12512197931">(251) 219-7931</a></p>
+<p class="disclaimer">Concept preview prepared for Sugar Nail Lounge. Not the official website.</p></div></footer>
+<div class="mbar"><a class="mb-book" href="tel:+12512197931">Call to book</a><a class="mb-alt" href="https://www.google.com/maps/search/?api=1&query=Sugar+Nail+Lounge+6750+Airport+Blvd+%234%2C+Mobile%2C+AL+36608" target="_blank" rel="noopener">Directions</a></div>
+</body></html>
