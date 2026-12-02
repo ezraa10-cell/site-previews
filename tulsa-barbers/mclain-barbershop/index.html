@@ -5,9 +5,20 @@
 <title>McLain Barbershop · Barbershop in Tulsa, OK (concept preview)</title>
 <meta name="description" content="Concept preview for McLain Barbershop, 4747 N Peoria Ave, Tulsa, OK 74126. Not the official website.">
 <meta name="theme-color" content="#fffaf0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffc93c'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' font-family='Georgia' fill='%2314306b'%3EM%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="McLain Barbershop · concept website preview">
+<meta property="og:description" content="Concept preview for McLain Barbershop, 4747 N Peoria Ave, Tulsa, OK 74126. Not the official website.">
+<meta property="og:url" content="https://ezraa10-cell.github.io/site-previews/tulsa-barbers/mclain-barbershop/">
+<meta property="og:image" content="https://ezraa10-cell.github.io/site-previews/tulsa-barbers/mclain-barbershop/assets/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/Fredoka.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/Outfit.woff2">
 <style>
 @font-face{font-family:'Fredoka';src:url(assets/fonts/Fredoka.woff2) format('woff2');font-weight:100 900;font-display:swap}
 @font-face{font-family:'Outfit';src:url(assets/fonts/Outfit.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Fredoka Fallback';src:local('Georgia');size-adjust:92%;ascent-override:95%;descent-override:25%}
 
 :root{--bg:#fffaf0;--surface:#ffffff;--ink:#14306b;--muted:#4e5f86;--accent:#ffc93c;--accent-ink:#14306b;--accent2:#14306b;--line:#ece4d2;--r:20px;
 --fd:'Fredoka',Georgia,serif;--fb:'Outfit',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
@@ -85,12 +96,89 @@ address{font-style:normal;font-size:1.25rem;margin:0 0 22px;font-weight:600}
 .t-mclain-barbershop .chips li{background:#14306b;color:#fff;border:0}
 .t-mclain-barbershop .review{box-shadow:0 10px 30px -18px rgba(20,48,107,.35)}
 
+:root{--fs-body:1.0625rem;--sp-1:8px;--sp-2:16px;--sp-3:24px;--sp-4:40px;--sp-5:64px}
+body{font-size:var(--fs-body);line-height:1.6;padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+html{scroll-padding-top:72px}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}.skip:focus{top:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--accent-text,var(--accent));outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.mbar{transition:none}}
+.btn{min-height:52px;border-radius:12px;font-weight:700}
+.btn-lg{min-height:56px;padding:14px 24px;font-size:1.0625rem}
+.btn-ghost{border:1.5px solid color-mix(in srgb,var(--ink) 45%,transparent);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink)}
+.btn small{font-size:.8125rem;opacity:1;font-weight:600;margin-top:2px}
+.btn-sm{flex-direction:row;gap:8px;min-height:44px}.btn-sm svg{width:18px;height:18px;flex:none}
+.sm-only{display:flex;flex-direction:column;align-items:center}.lg-only{display:none}
+.mbar{padding:10px 12px calc(10px + env(safe-area-inset-bottom));transition:transform .2s}
+.mbar a{height:52px;font-size:1.0625rem}.mb-alt{border:1.5px solid color-mix(in srgb,var(--ink) 45%,transparent)}
+.mbar.is-hidden{transform:translateY(110%)}
+.qf{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:4px}
+.qf-a{display:flex;align-items:center;min-height:44px;color:var(--ink);text-underline-offset:3px}
+.qf-t{font-weight:700;min-height:32px;display:flex;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:32px;padding:4px 12px;border-radius:999px;font:700 .875rem/1 var(--fb);background:color-mix(in srgb,var(--ink) 8%,transparent);color:var(--ink)}
+.chip::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.5}
+.chip.is-open::before{background:#1f9d55;opacity:1}.chip.is-closed::before{background:#c0392b;opacity:1}
+.hours tr.today{background:color-mix(in srgb,var(--accent) 14%,transparent);font-weight:700}
+.hours tr.today th::after{content:" · Today";font-weight:600;color:var(--muted)}
+.hours th,.hours td{padding:12px 8px}.hours td{white-space:nowrap}
+.sec{padding:var(--sp-5) 0}
+.eyebrow,.kicker{font-size:.8125rem;letter-spacing:.14em;color:var(--accent-text,var(--accent2))}
+.svc-price,.appt-note{color:var(--accent-text,var(--accent))}
+.fine{font-size:.9375rem}
+.disclaimer{font-size:.8125rem;opacity:1;color:var(--muted)}
+.foot a,.brand,.qf-a{display:inline-flex;align-items:center;min-height:44px}
+.pull{font-size:clamp(1.125rem,3.8vw,1.375rem);max-width:36ch;margin-bottom:6px}
+.pull-by{font:600 .8125rem var(--fb);color:var(--muted);margin:0 0 18px}
+.sub{font-size:1.125rem;color:var(--muted);margin:-.2em 0 14px;font-weight:600}
+.rating a,.rating-big a,.allrev{color:inherit;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.allrev{font-weight:700;margin-top:4px}
+.ph{margin:0}.cap{font:500 .75rem/1.4 var(--fb);color:var(--muted);margin-top:8px}
+.hero-fig{margin:0;justify-self:center;width:100%;max-width:460px}
+.hero-photo{width:100%}
+.hero-photo img{width:100%;height:auto}
+.today{background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);border-radius:16px;padding:24px;max-width:440px;width:100%;justify-self:center}
+.today .kicker{margin-bottom:8px}.today-h{margin:0}.today-t{font:600 1.5rem/1.2 var(--fd);margin:8px 0 12px}
+.review{padding:var(--sp-3);border-radius:16px}.review blockquote{font-size:1.0625rem;line-height:1.6}.review figcaption{font-size:.875rem}
+.js .review.long:not(.open) blockquote{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.more{margin-top:10px;background:none;border:0;padding:0;min-height:44px;font:700 .9375rem var(--fb);color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.gal figure{margin:0;overflow:hidden;border-radius:12px}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover}.gal.portrait img{aspect-ratio:3/4}
+.gal-wrap .cap{margin-top:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips li{padding:10px 16px;border-radius:999px;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);font-weight:600;background:transparent}
+.svc-cta{margin-top:18px}
+.catnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.catnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);text-decoration:none;font-weight:600}
+details.cat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px 20px}
+details.cat summary{cursor:pointer;min-height:52px;display:flex;align-items:center;justify-content:space-between;list-style:none}
+details.cat summary::-webkit-details-marker{display:none}details.cat summary::after{content:"+";font:700 1.4rem/1 var(--fb);color:var(--muted)}details.cat[open] summary::after{content:"–"}
+details.cat summary h3{margin:0;font-size:1.25rem}
+.pricing{display:grid;gap:12px;margin-bottom:12px}
+.pr{list-style:none;margin:0 0 10px;padding:0}.pr li{padding:10px 0;border-bottom:1px solid var(--line)}.pr li:last-child{border-bottom:0}
+.pr-top{display:flex;align-items:baseline;gap:10px}.pr-name{font-weight:600}.pr-dur{color:var(--muted);font-size:.875rem;white-space:nowrap}.pr-price{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+.pr-meta{color:var(--muted);font-size:.875rem;margin-top:2px}.dots{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px);min-width:12px}
+.menu-flat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:8px 22px;max-width:720px}
+.rows2{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:12px}.rows2 li{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px}.rows2 .svc-name{font-weight:700;display:block}.rows2 .svc-meta{color:var(--muted);font-size:.9375rem}
+.loc-img{margin:0 0 18px}.loc-img img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.reviews{display:grid;gap:18px}
+@media (min-width:760px){
+ .sec{padding:96px 0}.sm-only{display:none}.lg-only{display:inline}
+ .reviews{grid-template-columns:repeat(3,1fr)}
+ .reviews.featured{grid-template-columns:1.4fr 1fr}.reviews.featured .review:first-child{grid-row:span 2}
+ .reviews.pair{grid-template-columns:1fr 1fr}.reviews.n1{grid-template-columns:minmax(0,640px)}
+ .gal{grid-template-columns:repeat(3,1fr)}.gal.n4,.gal.n6{grid-template-columns:repeat(3,1fr)}.gal.n1{grid-template-columns:minmax(0,440px)}
+ .pricing{grid-template-columns:repeat(2,1fr);align-items:start}.rows2{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:1060px){.pricing{grid-template-columns:repeat(3,1fr)}}
+:root{--fd:'Fredoka','Fredoka Fallback',Georgia,serif;}.t-mclain-barbershop :is(.review,.card,.svc,details.cat,.menu-flat,.rows2 li){border-radius:6px;box-shadow:none;border-width:2px;border-style:solid}
+.t-mclain-barbershop h1{font-family:var(--fb);font-weight:800;letter-spacing:-.01em}.t-mclain-barbershop .hero-photo img{aspect-ratio:2/1}.t-mclain-barbershop .hero-fig .cap{margin-top:26px}
+
 </style></head>
 <body class="t-mclain-barbershop">
+<a class="skip" href="#top">Skip to content</a>
 
 <header class="top"><div class="wrap top-in"><a class="brand" href="#top"><span>McLain Barbershop</span></a>
-<nav class="nav"><a href="#reviews">Reviews</a><a href="#visit">Hours</a><a href="#visit">Location</a></nav>
-<a class="btn btn-accent btn-sm" href="tel:+19184028748">Book now</a></div></header>
+<nav class="nav"><a href="#reviews">Reviews</a><a href="#visit">Hours &amp; Location</a></nav>
+<a class="btn btn-accent btn-sm" href="tel:+19184028748" aria-label="Call McLain Barbershop at (918) 402-8748"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span class="sm-only">Call</span><span class="lg-only">Call (918) 402-8748</span></a></div></header>
 
 <main id="top">
 <section class="hero"><div class="wrap hero-in">
@@ -98,26 +186,40 @@ address{font-style:normal;font-size:1.25rem;margin:0 0 22px;font-weight:600}
 <p class="eyebrow">Barbershop · N Peoria Ave · Tulsa</p>
 <h1>McLain Barbershop</h1>
 <p class="pull">“Very professional and asked all the right questions to make sure they got exactly what they wanted.”</p>
-<p class="rating"><strong>4.9</strong> <span class="stars" role="img" aria-label="4.9 out of 5 stars"><span class="on" style="width:98%">★★★★★</span>★★★★★</span> <span>· 56 Google Maps reviews</span></p>
-<div class="btn-row"><a class="btn btn-accent btn-lg" href="tel:+19184028748">Book now<small>Call (918) 402-8748</small></a>
-<a class="btn btn-ghost btn-lg" href="tel:+19184028748">Call<small>(918) 402-8748</small></a></div>
-<p class="addr"><a href="https://www.google.com/maps/search/?api=1&query=McLain+Barbershop+4747+N+Peoria+Ave%2C+Tulsa%2C+OK+74126" target="_blank" rel="noopener">4747 N Peoria Ave, Tulsa, OK 74126</a></p>
+<p class="pull-by">Client review via BestProsInTown</p>
+<p class="rating"><strong>4.9</strong> <span class="stars" role="img" aria-label="4.9 out of 5 stars"><span class="on" style="width:98%">★★★★★</span>★★★★★</span> <span><a href="https://www.google.com/maps/search/?api=1&query=McLain+Barbershop+4747+N+Peoria+Ave%2C+Tulsa%2C+OK+74126" target="_blank" rel="noopener">56 Google Maps reviews</a></span></p>
+<div class="btn-row"><a class="btn btn-accent btn-lg" href="tel:+19184028748" aria-label="Call McLain Barbershop at (918) 402-8748"><span class="sm-only">Call to book<small>(918) 402-8748</small></span><span class="lg-only">Call (918) 402-8748</span></a><a class="btn btn-ghost btn-lg" href="https://www.google.com/maps/search/?api=1&query=McLain+Barbershop+4747+N+Peoria+Ave%2C+Tulsa%2C+OK+74126" target="_blank" rel="noopener">Directions<small>Google Maps</small></a></div>
+<ul class="qf"><li><span data-open-now class="chip">Hours as listed</span></li><li><a class="qf-a" href="https://www.google.com/maps/search/?api=1&query=McLain+Barbershop+4747+N+Peoria+Ave%2C+Tulsa%2C+OK+74126" target="_blank" rel="noopener">4747 N Peoria Ave, Tulsa, OK 74126</a></li></ul>
 </div>
-<figure class="ph hero-photo"><img src="assets/bestpros-cover.jpg" width="800" height="400" alt="Third-party photo via BestProsInTown listing · not the shop&#x27;s own" fetchpriority="high"><figcaption class="phcap">Third-party photo via BestProsInTown listing · not the shop&#x27;s own</figcaption></figure>
+<figure class="hero-fig"><div class="ph hero-photo"><img src="assets/hero.webp" width="399" height="200" alt="Fade with a star-shaped design cut into the side of the head" style="max-width:439px;aspect-ratio:2/1" fetchpriority="high" decoding="async"></div><figcaption class="cap">Third-party photo via BestProsInTown listing · not the shop&#x27;s own</figcaption></figure>
 </div></section>
-
-
-<section class="sec" id="reviews"><div class="wrap"><div class="sec-head"><p class="kicker">Reviews</p><h2>What clients say</h2>
-<p class="rating-big"><strong>4.9</strong> <span class="stars" role="img" aria-label="4.9 out of 5 stars"><span class="on" style="width:98%">★★★★★</span>★★★★★</span> <span>56 reviews on Google Maps</span></p><p class="fine">Rating and review count as shown on Google Maps, checked Nov 29, 2026.</p></div>
-<div class="reviews"><figure class="review"><span class="stars" role="img" aria-label="5 out of 5 stars"><span class="on" style="width:100%">★★★★★</span>★★★★★</span><blockquote>“Professional polite gentleman treated my son on the autism spectrum just as he was. Dwight was so gentle and explained to me and clarified how we wanted it. Batman was happy and satisfied so was momma.”</blockquote><figcaption><span class="rsrc">via BestProsInTown</span></figcaption></figure><figure class="review"><span class="stars" role="img" aria-label="5 out of 5 stars"><span class="on" style="width:100%">★★★★★</span>★★★★★</span><blockquote>“Amazing service. Took my brothers to get a hair cut. They made time for all three of them despite being busy. Very professional and asked all the right questions to make sure they got exactly what they wanted.”</blockquote><figcaption><span class="rsrc">via BestProsInTown</span></figcaption></figure><figure class="review"><span class="stars" role="img" aria-label="5 out of 5 stars"><span class="on" style="width:100%">★★★★★</span>★★★★★</span><blockquote>“McLain Barbershop did an exceptional job. Batman sat still, smiled, and thoroughly enjoyed it. 😍 Thank you for the outstanding service with my little man. Go check the guys out. Enjoy your haircut, big screen tv. #bbhproductionsoftulsa”</blockquote><figcaption><span class="rsrc">via BestProsInTown</span></figcaption></figure></div><p class="fine">Quotes reproduced as published on the sites named under each review.</p></div></section>
-<section class="sec" id="visit"><div class="wrap visit">
-<div class="card"><p class="kicker">Hours</p><h2>When we're open</h2><table class="hours"><tr><th>Monday</th><td>9 AM–5 PM</td></tr><tr><th>Tuesday</th><td>9 AM–5 PM</td></tr><tr><th>Wednesday</th><td>9 AM–5 PM</td></tr><tr><th>Thursday</th><td>9 AM–5 PM</td></tr><tr><th>Friday</th><td>9 AM–5 PM</td></tr><tr><th>Saturday</th><td>9 AM–5 PM</td></tr><tr class="closed"><th>Sunday</th><td>Closed</td></tr></table></div>
-<div class="card"><p class="kicker">Location</p><h2>Find the shop</h2><address>4747 N Peoria Ave, Tulsa, OK 74126</address>
-<div class="btn-row"><a class="btn btn-accent" href="https://www.google.com/maps/search/?api=1&query=McLain+Barbershop+4747+N+Peoria+Ave%2C+Tulsa%2C+OK+74126" target="_blank" rel="noopener">Get directions</a><a class="btn btn-ghost" href="tel:+19184028748">Call (918) 402-8748</a></div></div>
-</div></section>
-<section class="cta"><div class="wrap cta-in"><h2>Ready for a fresh cut?</h2><div class="btn-row"><a class="btn btn-accent btn-lg" href="tel:+19184028748">Book now<small>Call (918) 402-8748</small></a><a class="btn btn-ghost btn-lg" href="https://www.google.com/maps/search/?api=1&query=McLain+Barbershop+4747+N+Peoria+Ave%2C+Tulsa%2C+OK+74126" target="_blank" rel="noopener">Directions<small>Google Maps</small></a></div></div></section>
+<section class="sec" id="reviews"><div class="wrap"><div class="sec-head"><p class="kicker">Reviews</p><h2>What clients say</h2><p class="rating-big"><strong>4.9</strong> <span class="stars" role="img" aria-label="4.9 out of 5 stars"><span class="on" style="width:98%">★★★★★</span>★★★★★</span> <span><a href="https://www.google.com/maps/search/?api=1&query=McLain+Barbershop+4747+N+Peoria+Ave%2C+Tulsa%2C+OK+74126" target="_blank" rel="noopener">56 reviews on Google Maps</a></span></p><p class="fine">Rating and review count as shown on Google Maps, checked Nov 29, 2026.</p><p><a class="allrev" href="https://www.google.com/maps/search/?api=1&query=McLain+Barbershop+4747+N+Peoria+Ave%2C+Tulsa%2C+OK+74126" target="_blank" rel="noopener">Read all 56 reviews on Google Maps →</a></p></div><div class="reviews "><figure class="review"><span class="stars" role="img" aria-label="5 out of 5 stars"><span class="on" style="width:100%">★★★★★</span>★★★★★</span><blockquote>“Professional polite gentleman treated my son on the autism spectrum just as he was. Dwight was so gentle and explained to me and clarified how we wanted it. Batman was happy and satisfied so was momma.”</blockquote><figcaption><span class="rsrc">via BestProsInTown</span></figcaption></figure><figure class="review"><span class="stars" role="img" aria-label="5 out of 5 stars"><span class="on" style="width:100%">★★★★★</span>★★★★★</span><blockquote>“Amazing service. Took my brothers to get a hair cut. They made time for all three of them despite being busy. Very professional and asked all the right questions to make sure they got exactly what they wanted.”</blockquote><figcaption><span class="rsrc">via BestProsInTown</span></figcaption></figure><figure class="review"><span class="stars" role="img" aria-label="5 out of 5 stars"><span class="on" style="width:100%">★★★★★</span>★★★★★</span><blockquote>“McLain Barbershop did an exceptional job. Batman sat still, smiled, and thoroughly enjoyed it. 😍 Thank you for the outstanding service with my little man. Go check the guys out. Enjoy your haircut, big screen tv. #bbhproductionsoftulsa”</blockquote><figcaption><span class="rsrc">via BestProsInTown</span></figcaption></figure></div><p class="fine">Quotes reproduced as published on the sites named under each review.</p></div></section>
+<section class="sec" id="visit"><div class="wrap visit"><div class="card"><p class="kicker">Hours</p><h2>When we're open</h2><table class="hours"><caption class="sr">Opening hours</caption><tr><th>Monday</th><td>9 AM–5 PM</td></tr><tr><th>Tuesday</th><td>9 AM–5 PM</td></tr><tr><th>Wednesday</th><td>9 AM–5 PM</td></tr><tr><th>Thursday</th><td>9 AM–5 PM</td></tr><tr><th>Friday</th><td>9 AM–5 PM</td></tr><tr><th>Saturday</th><td>9 AM–5 PM</td></tr><tr class=closed><th>Sunday</th><td>Closed</td></tr></table></div><div class="card"><p class="kicker">Location</p><h2>Find the shop</h2><address>4747 N Peoria Ave, Tulsa, OK 74126</address><div class="btn-row"><a class="btn btn-accent" href="https://www.google.com/maps/search/?api=1&query=McLain+Barbershop+4747+N+Peoria+Ave%2C+Tulsa%2C+OK+74126" target="_blank" rel="noopener">Get directions</a><a class="btn btn-ghost" href="tel:+19184028748" aria-label="Call McLain Barbershop at (918) 402-8748">Call (918) 402-8748</a></div></div></div></section>
+<section class="cta"><div class="wrap cta-in"><h2>Ready for a fresh cut?</h2><div class="btn-row"><a class="btn btn-accent btn-lg" href="tel:+19184028748" aria-label="Call McLain Barbershop at (918) 402-8748"><span class="sm-only">Call to book<small>(918) 402-8748</small></span><span class="lg-only">Call (918) 402-8748</span></a><a class="btn btn-ghost btn-lg" href="https://www.google.com/maps/search/?api=1&query=McLain+Barbershop+4747+N+Peoria+Ave%2C+Tulsa%2C+OK+74126" target="_blank" rel="noopener">Directions<small>Google Maps</small></a></div></div></section>
 </main>
-<footer class="foot"><div class="wrap"><p><strong>McLain Barbershop</strong> · 4747 N Peoria Ave, Tulsa, OK 74126 · <a href="tel:+19184028748">(918) 402-8748</a></p>
+<footer class="foot"><div class="wrap"><p><strong>McLain Barbershop</strong> · 4747 N Peoria Ave, Tulsa, OK 74126 · <a href="tel:+19184028748" aria-label="Call McLain Barbershop at (918) 402-8748">(918) 402-8748</a></p>
 <p class="disclaimer">Concept preview prepared for McLain Barbershop. Not the official website.</p></div></footer>
-<div class="mbar"><a class="mb-book" href="tel:+19184028748">Call to book</a><a class="mb-alt" href="https://www.google.com/maps/search/?api=1&query=McLain+Barbershop+4747+N+Peoria+Ave%2C+Tulsa%2C+OK+74126" target="_blank" rel="noopener">Directions</a></div>
+<div class="mbar"><a class="mb-book" href="tel:+19184028748" aria-label="Call McLain Barbershop at (918) 402-8748">Call to book</a><a class="mb-alt" href="https://www.google.com/maps/search/?api=1&query=McLain+Barbershop+4747+N+Peoria+Ave%2C+Tulsa%2C+OK+74126" target="_blank" rel="noopener">Directions</a></div>
+<script>
+(function(){var d=document;d.documentElement.classList.add('js');
+var rows=[].slice.call(d.querySelectorAll('.hours tr')),chips=[].slice.call(d.querySelectorAll('[data-open-now]'));
+try{var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'long',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+var g=function(t){return parts.filter(function(p){return p.type===t})[0].value};
+var today=g('weekday'),now=(+g('hour')%24)*60+(+g('minute'));
+function t(h,m,ap){h=+h%12;if(/pm/i.test(ap))h+=12;return h*60+(+m||0)}
+function parse(s){var m=s.match(/(\d{1,2})(?::(\d{2}))?\s*(AM|PM)?\s*[–-]\s*(\d{1,2})(?::(\d{2}))?\s*(AM|PM)/i);if(!m)return null;
+ var a=m[3]||((+m[1]%12)<=(+m[4]%12)||+m[4]===12?m[6]:(/am/i.test(m[6])?'PM':'AM'));
+ return{o:t(m[1],m[2],a),c:t(m[4],m[5],m[6]),ol:m[1]+(m[2]?':'+m[2]:'')+' '+a.toUpperCase(),cl:m[4]+(m[5]?':'+m[5]:'')+' '+m[6].toUpperCase()}}
+rows.forEach(function(r){var th=r.querySelector('th'),td=r.querySelector('td');if(!th||!td||th.textContent.trim()!==today)return;
+ r.classList.add('today');var v=td.textContent.trim(),h=parse(v),x,c;
+ if(h&&now>=h.o&&now<h.c){x='Open now · until '+h.cl;c='is-open'}else if(h&&now<h.o){x='Closed now · opens '+h.ol;c='is-closed'}else{x='Closed now';c='is-closed'}
+ chips.forEach(function(e){e.textContent=x;e.classList.add(c)});
+ [].forEach.call(d.querySelectorAll('.today-t'),function(e){e.textContent=v})});}catch(e){}
+var b=d.querySelector('.mbar'),h=d.querySelector('.hero .btn-row');
+if(b&&h&&('IntersectionObserver' in window)){b.classList.add('is-hidden');new IntersectionObserver(function(e){b.classList.toggle('is-hidden',e[0].isIntersecting)}).observe(h)}
+[].forEach.call(d.querySelectorAll('.review.long'),function(f){var k=f.querySelector('.more');if(!k)return;k.hidden=false;
+ k.addEventListener('click',function(){var o=f.classList.toggle('open');k.setAttribute('aria-expanded',o);k.textContent=o?'Show less':'Read more'})});
+if(window.matchMedia&&matchMedia('(min-width:760px)').matches)[].forEach.call(d.querySelectorAll('details.cat'),function(x){x.open=true});
+})();
+</script>
 </body></html>
